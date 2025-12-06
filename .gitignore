@@ -1,0 +1,9 @@
+*.class
+/target/
+/bin/
+.idea/
+.vs/
+/.settings/
+/.project
+*.log
+*.tmp

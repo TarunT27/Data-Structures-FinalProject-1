@@ -1,0 +1,30 @@
+E004
+David Lee
+59000.25
+Human Resources
+HR Coordinator
+2
+E002
+Brian Smith
+68000.0
+Marketing
+Marketing Specialist
+3
+E001
+Alice Johnson
+72000.5
+Engineering
+Software Engineer
+5
+E003
+Carla Gomez
+81000.75
+Finance
+Financial Analyst
+7
+E005
+Emily Chen
+95000.0
+Engineering
+Senior Software Engineer
+9

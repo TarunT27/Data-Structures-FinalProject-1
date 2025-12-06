@@ -1,0 +1,30 @@
+E001
+Alice Johnson
+72000.50
+Engineering
+Software Engineer
+5
+E002
+Brian Smith
+68000.00
+Marketing
+Marketing Specialist
+3
+E003
+Carla Gomez
+81000.75
+Finance
+Financial Analyst
+7
+E004
+David Lee
+59000.25
+Human Resources
+HR Coordinator
+2
+E005
+Emily Chen
+95000.00
+Engineering
+Senior Software Engineer
+9

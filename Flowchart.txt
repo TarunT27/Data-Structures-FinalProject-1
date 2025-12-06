@@ -1,0 +1,13 @@
+[Start]
+   |
+Read Employee.txt
+   |
+Build Employee array
+   |
+Build max heap by salary
+   |
+Heap sort (swap root with end, heapify reduced heap)
+   |
+Write SortedEmployee.txt
+   |
+[End]
